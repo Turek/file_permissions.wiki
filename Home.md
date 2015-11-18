@@ -1,6 +1,4 @@
-Welcome to the drush_local_environment wiki!
-
-To checkout latest version:
+# To checkout latest version:
 
 `cd ~/.drush`
 
