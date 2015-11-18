@@ -1,4 +1,4 @@
-# To checkout latest version:
+## Checkout latest version
 
 `cd ~/.drush`
 
